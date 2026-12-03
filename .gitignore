@@ -1,0 +1,25 @@
+# Android Studio / IntelliJ
+*.iml
+/.idea/
+.kotlin/
+
+# Gradle and build output
+.gradle/
+/build
+/captures
+.externalNativeBuild
+.cxx
+*.apk
+*.aab
+
+# Machine-specific SDK path
+local.properties
+
+# Python
+__pycache__/
+*.pyc
+
+# Generated documents
+docs/*.pdf
+
+.DS_Store

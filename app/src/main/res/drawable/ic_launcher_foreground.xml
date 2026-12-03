@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Sound waves leave the phone (blue), bounce off a hand (white) and come back shifted (pink). -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Emitter -->
+    <path
+        android:fillColor="#38BDF8"
+        android:pathData="M36,54m-3.5,0a3.5,3.5 0,1 1,7 0a3.5,3.5 0,1 1,-7 0" />
+    <!-- Outgoing waves -->
+    <path
+        android:pathData="M41.7,48.3A8,8 0,0 1,41.7 59.7M46.6,43.4A15,15 0,0 1,46.6 64.6"
+        android:strokeWidth="3"
+        android:strokeColor="#38BDF8"
+        android:strokeLineCap="round" />
+    <!-- Reflecting hand -->
+    <path
+        android:pathData="M72,38v32"
+        android:strokeWidth="4"
+        android:strokeColor="#E2E8F0"
+        android:strokeLineCap="round" />
+    <!-- Echo -->
+    <path
+        android:pathData="M64.3,48.3A8,8 0,0 0,64.3 59.7M59.4,43.4A15,15 0,0 0,59.4 64.6"
+        android:strokeWidth="3"
+        android:strokeColor="#F472B6"
+        android:strokeLineCap="round" />
+</vector>
